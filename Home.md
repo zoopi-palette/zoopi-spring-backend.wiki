@@ -2,3 +2,4 @@
 ### Index
 - [Team Rules](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Team-Rules)
 - [Git Commit Message Convention](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Git-Commit-Message-Convention)
+- [Git Branch Convention](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Git-Branch-Convention)
