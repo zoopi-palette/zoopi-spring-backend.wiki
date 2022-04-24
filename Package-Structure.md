@@ -17,7 +17,7 @@
       │     │     │     │     │     │     ├── 📂request // http request dto -> request를 분해하여 service method argument로 사용
       │     │     │     │     │     │     └── 📂response // service에서 dto가 아닌, value를 반환받은 경우, 감싸서 반환할 response
       │     │     │     │     │     ├── 📂...
-      │     │     │     │     │     ├── 🔸ResultCode.java
+      │     │     │     │     │     ├── 🔸ResultCode.enum
       │     │     │     │     │     └── 🔸ResultResponse.java
       ├──🔹module-domain
       │     └── 📂src
@@ -41,7 +41,7 @@
       │     │     │     │     │     │     └── 📂aws
       │     │     │     │     ├── 📂exception
       │     │     │     │     │     ├── 📂response
-      │     │     │     │     │     │     ├── 🔸ErrorCode.java
+      │     │     │     │     │     │     ├── 🔸ErrorCode.enum
       │     │     │     │     │     │     └── 🔸ErrorResponse.java
       │     │     │     │     │     ├── 🔸BusinessException.java
       │     │     │     │     │     ├── 🔸EntityNotFoundException.java
