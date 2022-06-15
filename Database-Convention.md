@@ -32,5 +32,5 @@
 - `접두어-테이블 명-컬럼 명`
     > ex) `uix-accounts-login_email`
 
-## Reference
+### Reference
 - [[MySQL] 데이터베이스 명명 규칙 (by 르매)](https://purumae.tistory.com/200)
