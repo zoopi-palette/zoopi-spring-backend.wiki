@@ -4,4 +4,5 @@
 - [Git Commit Message Convention](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Git-Commit-Message-Convention)
 - [Git Branch Convention](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Git-Branch-Convention)
 - [Database Convention](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Database-Convention)
-- [Package Structure](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Package-Structure)
+- [Project Structure](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Package-Structure)
+- [Java Code Convention](https://github.com/zoopi-palette/zoopi-spring-backend/wiki/Java-Code-Convention)
