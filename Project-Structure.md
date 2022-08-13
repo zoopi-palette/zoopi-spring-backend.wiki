@@ -87,7 +87,8 @@
 ```
 
 ### Module Dependency
-![image](https://user-images.githubusercontent.com/68049320/184476392-db38733f-e423-4458-885e-4165a60aae42.png)
+![image](https://user-images.githubusercontent.com/68049320/184516322-5037d2e3-6bbb-4e2f-bd85-417d7de86e59.png)
+
 
 ### Reference
 - [멀티모듈 설계 이야기 with Spring, Gradle (by 권용근)](https://techblog.woowahan.com/2637/)
