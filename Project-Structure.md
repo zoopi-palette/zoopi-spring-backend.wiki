@@ -8,23 +8,18 @@
       │     │     │     └── 📂java/com/zoopi
       │     │     │     │     ├── 📂swagger
       │     │     │     │     │     └── 🔸SwaggerConfig.java
-      │     │     │     │     ├── 📂api
-      │     │     │     │     │     ├── 📂admin
-      │     │     │     │     │     ├── 📂client
-      │     │     │     │     │     │     ├── 📂member
+      │     │     │     │     ├── 📂admin
+      │     │     │     │     ├── 📂client
+      │     │     │     │     │     ├── 📂member
+      │     │     │     │     │     │     ├── 📂api
       │     │     │     │     │     │     │     └── 🔸MemberAuthApi.java
-      │     │     │     │     ├── 📂model
-      │     │     │     │     │     ├── 📂admin
-      │     │     │     │     │     ├── 📂client
-      │     │     │     │     │     │     ├── 📂member
-      │     │     │     │     │     │     │     ├── 📂request
-      │     │     │     │     │     │     │     │     └── 🔸MemberAuthRequest.java
-      │     │     │     │     │     │     │     ├── 📂response
-      │     │     │     │     │     │     │     │     └── 🔸MemberAuthResponse.java
-      │     │     │     │     │     ├── 🔸ErrorCode.enum
-      │     │     │     │     │     ├── 🔸ErrorResponse.java
-      │     │     │     │     │     ├── 🔸ResultCode.enum
-      │     │     │     │     │     └── 🔸ResultResponse.java
+      │     │     │     │     │     │     ├── 📂model
+      │     │     │     │     │     │     │     └── 🔸MemberAuthRequest.java
+      │     │     │     │     │     │     │     └── 🔸MemberAuthResponse.java
+      │     │     │     │     ├── 🔸ErrorCode.enum
+      │     │     │     │     ├── 🔸ErrorResponse.java
+      │     │     │     │     ├── 🔸ResultCode.enum
+      │     │     │     │     └── 🔸ResultResponse.java
 
       ├──🔹module-application
       │     └── 📂src
@@ -35,11 +30,10 @@
       │     │     │     │     ├── 📂admin
       │     │     │     │     ├── 📂batch
       │     │     │     │     ├── 📂client
-      │     │     │     │     │     ├── 📂controller
-      │     │     │     │     │     │     ├── 📂member
+      │     │     │     │     │     ├── 📂member
+      │     │     │     │     │     │     ├── 📂controller
       │     │     │     │     │     │     │     └── 🔸MemberAuthController.java
-      │     │     │     │     │     ├── 📂service
-      │     │     │     │     │     │     ├── 📂member
+      │     │     │     │     │     │     ├── 📂service
       │     │     │     │     │     │     │     ├── 🔸MemberService.java
       │     │     │     │     │     │     │     ├── 🔸SnsAccountService.java
       │     │     │     │     │     │     │     ├── 📂dto
